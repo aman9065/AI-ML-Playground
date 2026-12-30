@@ -51,3 +51,31 @@ age = 36
 txt = f"My name is John, I am {age}"
 print(txt)
 
+# Distinct Characters in Python Strings
+
+text = "programming"
+distinct_chars = set(text)
+print(distinct_chars) 
+print(len(distinct_chars)) # returns 8
+
+# without set
+text = "programming"
+distinct_chars = []
+for char in text:
+    if char not in distinct_chars:
+        distinct_chars.append(char)
+print(distinct_chars)
+print(len(distinct_chars))
+
+
+
+
+
+
+
+
+
+
+
+
+
