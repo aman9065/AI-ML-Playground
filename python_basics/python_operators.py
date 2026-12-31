@@ -9,3 +9,13 @@ sum3 = sum2 + sum2   # 800 (400 + 400)
 print(sum1)
 print(sum2)
 print(sum3)
+
+# Arithmetic Operators
+
+# +	    Addition	       x + y	
+# -	    Subtraction	       x - y	
+# *	    Multiplication	   x * y	
+# /	    Division	       x / y	
+# %	    Modulus	           x % y	
+# **	Exponentiation	   x ** y	
+# //	Floor division	   x // y	
